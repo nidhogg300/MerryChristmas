@@ -1,0 +1,39 @@
+<!doctype html><html lang="es"><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name=theme-color content="#090607"><title data-texto="pestana"></title>
+<link rel=stylesheet href="style.css">
+<body>
+<div id=art></div>
+<canvas aria-hidden=true></canvas>
+<main>
+<h1 data-texto="titulo"></h1>
+<p id=ded data-texto="dedicatoria"></p>
+<button id=openLetter><span data-texto="abrir"></span></button>
+</main>
+<article hidden>
+<button id=closeLetter aria-label="Cerrar carta">×</button>
+<section>
+<small data-texto="navidad"></small>
+<h2 data-texto="saludo"></h2>
+<p data-texto="parrafo1"></p>
+<p data-texto="parrafo2"></p>
+<p data-texto="parrafo3"></p>
+<em data-texto="firma"></em>
+<button class=next data-texto="verConcierto"></button>
+</section>
+<section hidden>
+<small data-texto="fecha"></small>
+<h2 data-texto="banda"></h2>
+<p data-texto="lugar"></p>
+<div id=timer></div>
+<p data-texto="dedicatoriaFinal"></p>
+<button class=next data-texto="secreto"></button>
+</section>
+<section hidden>
+<small data-texto="encabezado"></small>
+<h2 data-texto="deseos"></h2>
+<div id=wishes><button aria-label="Primer deseo">♥</button><button aria-label="Segundo deseo">♥</button><button aria-label="Tercer deseo">♥</button></div>
+<p id=wish aria-live=polite data-texto="instruccion"></p>
+<button class=next data-texto="volver"></button>
+</section></article>
+<audio src="diciembre.mp3" loop preload=auto></audio>
+<button id=sound aria-label="Activar música"><i></i><i></i><i></i><i></i><i></i></button>
+<script src="textos.js"></script><script src="app.js"></script></body></html>

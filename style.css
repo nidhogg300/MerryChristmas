@@ -1,0 +1,44 @@
+*{box-sizing:border-box}
+body{margin:0;background:#090607;color:#ffe9d4;font:18px Georgia,serif;overflow:hidden;--s:min(106dvh,116vw);height:100dvh;display:grid;place-items:center;text-align:center}
+body:before{content:'';position:fixed;inset:-8%;background:linear-gradient(#08000288,#09000388),url(art.webp) center/cover;filter:blur(13px)}
+#art,main{position:absolute;width:var(--s);height:var(--s);transition:opacity .6s,transform .8s;left:50%;top:50%;translate:-50% -50%}
+#art{background:url(art.webp) center/contain;mask-image:linear-gradient(90deg,transparent,#000 9% 91%,transparent),linear-gradient(transparent,#000 8% 92%,transparent);mask-composite:intersect}
+#art:after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 9% 6%,#ff942780,transparent 8%),radial-gradient(circle at 92% 36%,#ff922875,transparent 9%),radial-gradient(circle at 50% 66%,#ff092545,transparent 10%);mix-blend-mode:screen;animation:glow 2s infinite alternate}
+h1{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+#ded{position:absolute;top:42%;width:100%;transform:translateY(-50%);font-style:italic;font-size:clamp(19px,calc(var(--s)*.032),34px);letter-spacing:.045em;margin:0}
+button{background:none;border:none;color:inherit;cursor:pointer;font:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#openLetter{position:absolute;top:48%;left:24%;width:52%;height:40%;display:flex;justify-content:center;align-items:flex-end;padding:0}
+#openLetter span,.next{background:linear-gradient(#641326,#370611);border:1px solid #cea084;box-shadow:inset 0 0 0 3px #400a16,inset 0 0 0 4px #995a52,0 4px 24px #0009;padding:15px 26px;font:small-caps 18px Georgia;letter-spacing:.08em;white-space:nowrap;transition:.3s}
+#openLetter:hover span,.next:hover{filter:brightness(1.32);transform:translateY(-3px)}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:4}
+#sound{position:fixed;right:18px;top:max(18px,env(safe-area-inset-top));border-radius:50%;border:1px solid #b99479;background:#12090bdf;width:46px;height:46px;display:flex;align-items:center;justify-content:center;gap:3px}
+i{height:8px;width:2px;background:currentColor}
+i:nth-child(even){height:16px;animation-delay:-.33s!important}i:nth-child(3){height:22px;animation-delay:-.15s!important}
+.active i{animation:pulse .53s infinite alternate}
+.reading main{opacity:0;transform:scale(1.3)}
+.reading #art{opacity:.39;transform:scale(1.06)}
+article{position:relative;background:linear-gradient(#1a0b0ff7,#100a0dfc);border:1px solid #c09572;outline:1px solid #845344;outline-offset:-8px;box-shadow:0 20px 70px #000;width:min(91vw,460px);max-height:calc(100dvh - 142px);overflow:auto;padding:44px 30px;animation:enter .75s both}
+section{animation:enter .55s both}
+#closeLetter{position:absolute;right:8px;top:8px;font-size:29px;width:44px;height:44px;z-index:2}
+small,sub{font:12px Arial;letter-spacing:.16em;text-transform:uppercase;color:#e6b19c;display:block}
+h2{font-size:clamp(32px,5vh,48px);font-style:italic;font-weight:400;margin:22px 0}
+section p,em{line-height:1.45;font-size:clamp(17px,2.3vh,20px)}
+em{color:#edacae}
+.next{display:block;margin:30px auto 0}
+#timer,#wishes{display:flex;justify-content:space-around;font-size:32px;margin:25px 0}
+#wishes button{font-size:44px;color:#ae5261;animation:beat 1.6s infinite}
+#wishes .lit{color:#ffb2a4;text-shadow:0 0 24px red}
+#wish{min-height:6em}
+@keyframes enter{from{opacity:0;transform:translateY(30px) scale(.96)}}
+@keyframes glow{from{opacity:.32}to{opacity:1}}
+@keyframes beat{50%{transform:scale(1.15)}}
+@keyframes pulse{to{transform:scaleY(.28)}}
+@media(max-aspect-ratio:4/5){
+body:before{background-size:100% 100%;filter:blur(4px)}
+#art{mask-image:linear-gradient(transparent,#000 14% 86%,transparent)}
+#openLetter{height:46%}
+#openLetter span{font-size:17px;padding:14px 22px}
+}
+@media(max-height:530px){#openLetter{height:48%}#openLetter span{padding:10px 18px;font-size:16px}article{max-height:90dvh;width:74vw}}
+@media(prefers-reduced-motion:reduce){*,:after{animation:none!important;transition:none!important}}
+#art,main{position:fixed}

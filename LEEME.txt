@@ -1,0 +1,1 @@
+Extrae la carpeta completa. Edita textos.js en VS Code y guarda en UTF-8. Abre index.html en tu navegador y recarga para ver los cambios. Merry Gothmas está dibujado en art.webp. Para modificar la versión en línea debes volver a publicar los archivos.
