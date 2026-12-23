@@ -22,8 +22,8 @@ const textos = {
   "volver": "Volver a la carta",
   "hoy": "¡Es hoy, mi amor!",
   "despues": "Tu noche en Bogotá",
-  "deseo1": "Mi deseo para esta noche es seguir descubriendo contigo todas las formas bonitas que tiene el amor.",
-  "deseo2": "Entre todos los regalos que podría recibir, ninguno se compara con la tranquilidad de saber que cuento contigo.",
-  "deseo3": "No hay estrella que ilumine mis noches tanto como tu presencia. Gracias por hacer tan especial mi vida.",
+  "deseo1": "Esta noche deseo que sigamos construyendo nuestro nidito de amor :3.",
+  "deseo2": "Que nunca te falten razones para regalarme esa sonrisa tan bonita que tanto me gusta.",
+  "deseo3": "Y que sigas teniendo ese corazón tan grande y puro.",
   "fechaContador": "2027-02-28T00:00:00-05:00"
 };
